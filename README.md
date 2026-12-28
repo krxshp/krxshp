@@ -2,7 +2,7 @@ computer engineering student at mcmaster
 
 - co-founder @ apiary 3d
 - controls lead @ mcmaster rocketry
-- prev. electrical engineering intern @ vitacore
+- electrical engineer @ vitacore
 
 stack: kicad · fusion · inventor · stm32 · esp32 · rp2040 · systemverilog · c/c++ · python · rust
 
