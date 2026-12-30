@@ -1,6 +1,5 @@
 computer engineering student at mcmaster
 
-- co-founder @ apiary 3d
 - controls lead @ mcmaster rocketry
 - electrical engineer @ vitacore
 
